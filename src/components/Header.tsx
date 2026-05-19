@@ -22,11 +22,11 @@ export function Header() {
           <Link href="/rankings/shopee" className="text-sm text-slate-400 hover:text-white transition-colors">
             蝦皮排行榜
           </Link>
-          <Link href="#" className="text-sm text-slate-400 hover:text-white transition-colors opacity-50 cursor-not-allowed" title="即將推出">
-            旅遊榜 <span className="text-[10px] text-emerald-500 ml-1">即將推出</span>
+          <Link href="/rankings/travel" className="text-sm text-slate-400 hover:text-white transition-colors">
+            ✈️ 旅遊票券榜
           </Link>
-          <Link href="#" className="text-sm text-slate-400 hover:text-white transition-colors opacity-50 cursor-not-allowed" title="即將推出">
-            SaaS 工具榜 <span className="text-[10px] text-emerald-500 ml-1">即將推出</span>
+          <Link href="#" className="text-sm text-slate-400 hover:text-white transition-colors opacity-40 cursor-not-allowed">
+            SaaS 工具榜 <span className="text-[10px] text-slate-500 ml-1">即將推出</span>
           </Link>
         </nav>
 

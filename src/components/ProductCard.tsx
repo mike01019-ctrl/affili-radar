@@ -31,6 +31,7 @@ const CATEGORY_GRADIENT: Record<string, string> = {
   '流行服飾': 'from-purple-900/60 to-violet-800/40',
   '居家生活': 'from-green-900/60 to-emerald-800/40',
   '食品飲料': 'from-orange-900/60 to-amber-800/40',
+  '旅遊票券': 'from-sky-900/60 to-blue-800/40',
 };
 
 const CATEGORY_EMOJI: Record<string, string> = {
@@ -39,6 +40,7 @@ const CATEGORY_EMOJI: Record<string, string> = {
   '流行服飾': '👟',
   '居家生活': '🏠',
   '食品飲料': '🧃',
+  '旅遊票券': '✈️',
 };
 
 function ProductImage({ product }: { product: Product }) {
