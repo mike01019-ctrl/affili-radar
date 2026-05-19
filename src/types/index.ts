@@ -42,19 +42,21 @@ export interface RankingResponse {
   updatedAt: string;
 }
 
+// GraphQL response fields from Shopee Affiliate Open API (camelCase)
 export interface ShopeeApiProduct {
-  itemid: number;
-  shopid: number;
-  name: string;
-  price: number;
-  price_max: number;
-  commission_rate: string;
-  sales: string;
-  image: string;
-  shop_name: string;
-  category_id: number;
-  product_link: string;
-  affiliate_link: string;
-  offer_link: string;
-  period: number;
+  itemId: number;
+  shopId: number;
+  productName: string;
+  priceMin: number;   // unit: NTD * 100000
+  priceMax: number;
+  commissionRate: string; // e.g. "6.50"
+  sales: string;      // cumulative sold count
+  imageUrl: string;
+  shopName: string;
+  catId: number;
+  productLink: string;
+  offerLink: string;  // affiliate link with site tracking code
+  periodStartTime: number;
+  periodEndTime: number;
+  ratingStar: number;
 }

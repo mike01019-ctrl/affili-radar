@@ -7,21 +7,13 @@ import { RadarModeToggle } from '@/components/RadarModeToggle';
 import { ProductCard } from '@/components/ProductCard';
 import { GenerateLinkModal } from '@/components/GenerateLinkModal';
 import { cn } from '@/lib/utils';
+import { SHOPEE_CATEGORIES } from '@/lib/mock-data';
 
 const SORT_OPTIONS = [
   { value: 'sales_growth', label: '今日銷量爆衝' },
   { value: 'commission_rate', label: '最高分潤率' },
   { value: 'roi', label: '最高單筆收益' },
 ] as const;
-
-const CATEGORY_OPTIONS = [
-  { value: 'all', label: '全部分類' },
-  { value: 'beauty', label: '美妝保養' },
-  { value: 'electronics', label: '3C電子' },
-  { value: 'fashion', label: '流行服飾' },
-  { value: 'home', label: '居家生活' },
-  { value: 'food', label: '食品飲料' },
-];
 
 interface Props {
   initialMode: RadarMode;
@@ -74,7 +66,7 @@ export function RankingsClient({ initialMode }: Props) {
                   onChange={(e) => setCategory(e.target.value)}
                   className="text-xs bg-slate-800 border border-slate-700 text-slate-300 rounded-lg px-2 py-1.5 focus:outline-none focus:border-emerald-500"
                 >
-                  {CATEGORY_OPTIONS.map((o) => (
+                  {SHOPEE_CATEGORIES.map((o) => (
                     <option key={o.value} value={o.value}>{o.label}</option>
                   ))}
                 </select>
